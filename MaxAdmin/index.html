@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>MaxAdmin — site editor</title>
+  <link rel="stylesheet" href="../css/style.css?v=3" />
+  <style>
+    body { background: var(--panel); }
+    .admin-shell {
+      display: grid;
+      grid-template-columns: minmax(360px, 480px) 1fr;
+      gap: 0;
+      height: 100vh;
+    }
+    .admin-form-col {
+      overflow-y: auto;
+      padding: 20px 22px 80px;
+      border-right: 2px solid var(--ink);
+      background: var(--panel);
+    }
+    .admin-preview-col { display: flex; flex-direction: column; height: 100vh; }
+    .admin-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 18px; padding-bottom: 14px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .admin-bar h1 { font-size: 18px; }
+    .admin-bar .status { font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
+    .admin-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .admin-actions .btn { padding: 7px 12px; font-size: 12.5px; }
+
+    .field-section { margin-bottom: 26px; }
+    .field-section > summary {
+      cursor: pointer; font-weight: 700; font-size: 13px; letter-spacing: 0.08em;
+      text-transform: uppercase; padding: 8px 0; color: var(--muted);
+      list-style: none;
+    }
+    .field-section > summary::-webkit-details-marker { display: none; }
+    .field-section > summary::before { content: "▸ "; }
+    .field-section[open] > summary::before { content: "▾ "; }
+    .field-section[open] > summary { color: var(--ink); }
+
+    .field { margin-bottom: 10px; }
+    .field label { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+    .field input, .field textarea, .field select {
+      width: 100%; font: inherit; font-size: 13.5px; padding: 7px 9px;
+      border: 1.5px solid var(--line); background: #fff; color: var(--ink);
+      border-radius: 3px;
+    }
+    .field textarea { resize: vertical; min-height: 54px; font-family: var(--mono); font-size: 12.5px; }
+    .field input:focus, .field textarea:focus, .field select:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+    .field .warn { font-size: 11px; color: #a33; margin-top: 3px; }
+
+    .list-item {
+      border: 1.5px solid var(--line); border-radius: 4px; padding: 12px;
+      margin-bottom: 10px; background: #fff;
+    }
+    .list-item-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .list-item-head span { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+    .list-item-remove {
+      font-family: var(--mono); font-size: 11px; color: #a33; background: none;
+      border: none; cursor: pointer; text-decoration: underline;
+    }
+    .list-add {
+      font-family: var(--mono); font-size: 12px; font-weight: 700; background: none;
+      border: 1.5px dashed var(--line); border-radius: 4px; padding: 8px; width: 100%;
+      cursor: pointer; color: var(--muted);
+    }
+    .list-add:hover { border-color: var(--ink); color: var(--ink); }
+
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+    .preview-tabs { display: flex; gap: 6px; padding: 12px 16px; border-bottom: 2px solid var(--ink); background: var(--paper); }
+    .preview-tabs button {
+      font-family: var(--mono); font-size: 12px; font-weight: 700; padding: 6px 12px;
+      border: 1.5px solid var(--ink); border-radius: 20px; background: transparent; cursor: pointer;
+    }
+    .preview-tabs button.active { background: var(--ink); color: var(--paper); }
+    .preview-frame-wrap { flex: 1; }
+    #preview-frame { width: 100%; height: 100%; border: 0; background: #fff; }
+
+    .note-banner {
+      font-size: 12.5px; background: #fff8e6; border: 1.5px solid #e0c068;
+      border-radius: 4px; padding: 10px 12px; margin-bottom: 18px; color: #5a4610;
+    }
+  </style>
+</head>
+<body>
+  <div class="admin-shell">
+    <div class="admin-form-col">
+      <div class="admin-bar">
+        <div>
+          <h1>MaxAdmin</h1>
+          <div class="status" id="status-text">Loading…</div>
+        </div>
+        <div class="admin-actions">
+          <button class="btn" id="btn-reset" type="button">Reset to published</button>
+          <button class="btn accent" id="btn-export" type="button">Export site-data.json ↓</button>
+        </div>
+      </div>
+
+      <div class="note-banner">
+        This edits a <strong>local draft only</strong> (saved in this browser). It never touches
+        the live site. To publish: export the file, replace <code>site/js/site-data.json</code>
+        in the repo, then commit &amp; push.
+      </div>
+
+      <div id="form-root"><!-- built by admin.js --></div>
+
+      <div class="note-banner" style="margin-top:22px">
+        If you changed CV content (profile, experience, education, skills, languages, or
+        identity), regenerate the PDF before publishing:
+        <br /><code>./update-cv-pdf.ps1</code>
+      </div>
+    </div>
+
+    <div class="admin-preview-col">
+      <div class="preview-tabs">
+        <button type="button" data-page="index.html" class="active">Home</button>
+        <button type="button" data-page="projects.html">Work</button>
+        <button type="button" data-page="cv.html">CV</button>
+      </div>
+      <div class="preview-frame-wrap">
+        <iframe id="preview-frame" title="Live preview"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/render-utils.js?v=1"></script>
+  <script src="admin.js?v=1"></script>
+</body>
+</html>

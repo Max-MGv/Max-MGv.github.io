@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Max Mghvdliashvili</title>
+  <meta name="description" content="CV of Max Mghvdliashvili — Data Analyst at TBC Bank, Tbilisi. View online or download as PDF." />
+  <link rel="stylesheet" href="css/style.css?v=3" />
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <span class="nav-left">
+        <a class="brand" href="index.html">MAX MGHVDLIASHVILI</a>
+        <span class="nav-icons">
+          <a class="icon-pill" href="mailto:max.mghvdliashvili@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="16" height="12" rx="1.5"/><path d="M3 5.5 10 11 17 5.5"/></svg>
+          </a>
+          <a class="icon-pill" href="tel:+995593114849" aria-label="Call" title="Call">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h2.8l1.2 3.4L6.8 8.1a10.5 10.5 0 0 0 5.1 5.1l1.7-1.7 3.4 1.2v2.8c0 .9-.8 1.6-1.7 1.5C8.8 16.3 3.7 11.2 3 4.7 2.9 3.8 3.6 3 4.5 3z"/></svg>
+          </a>
+          <a class="icon-pill" href="https://www.linkedin.com/in/max-mg-a7365428b/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6.7 8.3v6M6.7 6v.01M9.7 14.3V8.3M9.7 10.8c0-1.4 1-2.5 2.3-2.5s2.3 1.1 2.3 2.5v3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </span>
+      </span>
+      <span class="links">
+        <a href="index.html">HOME ←</a>
+        <a href="projects.html">WORK →</a>
+        <a href="https://github.com/Max-MGv">GITHUB ↗</a>
+      </span>
+    </nav>
+
+    <header class="page-intro">
+      <div class="kicker"><b>CV</b>&nbsp;&nbsp;CURRICULUM VITAE</div>
+      <h1>The paper&nbsp;trail.</h1>
+      <p class="lede" style="margin-bottom: 26px">
+        Read it here, or take it with you.
+      </p>
+
+      <div class="cv-actions">
+        <a id="cv-download" class="btn accent" href="Max_Mg_CV_Compact.pdf" download="Max_Mghvdliashvili_CV_Compact.pdf">Download PDF ↓</a>
+        <button class="btn" onclick="window.print()">Print</button>
+      </div>
+      <span id="cv-download-note" class="dl-note">Downloads the compact version — positions only, no bullets. Switch view at the Experience section below.</span>
+    </header>
+
+    <article id="cv"><!-- rendered by cv-render.js from js/site-data.json --></article>
+
+    <footer>
+      <div class="foot">
+        <div class="big">Say <a href="mailto:max.mghvdliashvili@gmail.com">hello.</a></div>
+        <div class="small">
+          <a href="https://github.com/Max-MGv">GITHUB ↗</a> / <a href="https://www.linkedin.com/in/max-mg-a7365428b/">LINKEDIN ↗</a><br />
+          TBILISI, 44.79°E
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/render-utils.js?v=1"></script>
+  <script src="js/cv-render.js?v=3"></script>
+  <script>
+    // Detailed vs. "positions only" toggle. Compact mode just hides the
+    // bullet lists via CSS — same rendered data, no re-render needed.
+    // Two PDFs are pre-generated (update-cv-pdf.ps1); the Download button
+    // always points at the one matching what's currently on screen.
+    // cv-render.js fetches site-data.json and renders #cv asynchronously,
+    // so this waits for its "cv:rendered" signal before touching the DOM.
+    document.addEventListener("cv:rendered", function () {
+      const cv = document.getElementById("cv");
+      const buttons = document.querySelectorAll(".cv-toggle button");
+      const dl = document.getElementById("cv-download");
+      const dlNote = document.getElementById("cv-download-note");
+
+      function applyView(view) {
+        cv.classList.toggle("cv-compact", view === "compact");
+        buttons.forEach((b) => b.classList.toggle("active", b.dataset.view === view));
+        if (view === "compact") {
+          dl.href = "Max_Mg_CV_Compact.pdf";
+          dl.download = "Max_Mghvdliashvili_CV_Compact.pdf";
+          dlNote.textContent = "Downloads the compact version — positions only, no bullets.";
+        } else {
+          dl.href = "Max_Mg_CV.pdf";
+          dl.download = "Max_Mghvdliashvili_CV.pdf";
+          dlNote.textContent = "Downloads the detailed version, with achievement bullets.";
+        }
+        localStorage.setItem("cvView", view);
+      }
+
+      buttons.forEach((b) => b.addEventListener("click", () => applyView(b.dataset.view)));
+
+      // ?compact=1 lets update-cv-pdf.ps1 force compact mode when
+      // generating the compact PDF, without disturbing a visitor's saved preference.
+      // Default is "positions only" — recruiters scan titles first.
+      const forced = new URLSearchParams(location.search).get("compact");
+      const initial = forced === "1" ? "compact" : forced === "0" ? "detailed" : (localStorage.getItem("cvView") || "compact");
+      applyView(initial);
+    });
+  </script>
+</body>
+</html>

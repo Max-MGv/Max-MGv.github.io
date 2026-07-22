@@ -1,0 +1,210 @@
+{
+  "identity": {
+    "name": "Max Mghvdliashvili",
+    "title": "Data Analyst",
+    "location": "Tbilisi, Georgia",
+    "phone": "+995 593 11 48 49",
+    "email": "max.mghvdliashvili@gmail.com"
+  },
+
+  "links": [
+    { "label": "max-mgv.github.io", "url": "https://max-mgv.github.io" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/max-mg-a7365428b/" },
+    { "label": "GitHub", "url": "https://github.com/Max-MGv" }
+  ],
+
+  "hero": {
+    "kicker": "DATA ANALYST",
+    "kickerSub": "TBC BANK — TBILISI",
+    "headline": ["Raw, messy data in.", "Decisions out."],
+    "lede": "Databricks, PySpark & SQL by day — dashboards, pipelines and agentic AI tools for the payments domain at Georgia's largest bank. Live Power BI work below, explorable in your browser.",
+    "photoCaption": "MAX — TBILISI ☺"
+  },
+
+  "highlights": [
+    { "value": "40+", "label": "REPORTS GOVERNED" },
+    { "value": "5", "label": "LIVE DASHBOARDS" },
+    { "value": "POWER BI → DATABRICKS", "label": "MIGRATION" },
+    { "value": "3+", "label": "YEARS IN DATA" }
+  ],
+
+  "about": {
+    "text": "Before data I was a sous-chef, a marketer at Philip Morris, and a military interpreter — an unusual path that taught me to communicate clearly and stay calm when things are on fire. Since 2023 I've worked in analytics across compliance, FMCG and banking. CS50x graduate, currently deep in Databricks and building things with agentic AI."
+  },
+
+  "profile": "Data analyst moving into data engineering. At TBC Bank — the largest bank in Georgia — I work in Databricks (PySpark, SQL, AI/BI dashboards) and build internal tools with agentic AI workflows, after several years of building and administering Power BI reporting. I turn raw, messy data into reporting that people actually use.",
+
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "company": "TBC Bank",
+      "location": "Tbilisi",
+      "dates": "July 2025 — Present",
+      "bullets": [
+        "Payments team, Knowledge Center — governing a portfolio of 40+ reports across the bank's payments domain: ownership, data quality and access.",
+        "Driving the reporting migration from Power BI to Databricks AI/BI dashboards, and the platform move from Dremio to Databricks, working in PySpark and SQL.",
+        "Building internal tools and applications with agentic workflows (Databricks agents) to automate reporting and routine analysis."
+      ]
+    },
+    {
+      "role": "Power BI Developer & Administrator",
+      "company": "Prime Compliance (PCL)",
+      "location": "Remote",
+      "dates": "March 2024 — July 2025",
+      "bullets": [
+        "Owned the Power BI environment end to end: data models, DAX measures, report design, workspace administration and access control.",
+        "Built and maintained operational dashboards for payments compliance, including PSP approval-ratio tracking and chargeback reporting."
+      ]
+    },
+    {
+      "role": "Data Analyst",
+      "company": "Diplomat Georgia",
+      "location": "Tbilisi",
+      "dates": "October 2023 — March 2024",
+      "bullets": [
+        "Built HR analytics reporting in Power BI — hires & separations, recruitment pipeline and monthly operational dashboards."
+      ]
+    },
+    {
+      "role": "Content Analyst",
+      "company": "Majorel",
+      "location": "Tbilisi",
+      "dates": "March 2023 — October 2023",
+      "bullets": []
+    }
+  ],
+
+  "earlierCareer": "Sous-chef (Adjara Group) · Digital marketing execution (Philip Morris International) · Military interpreter (KVG, Hohenfels) · Event & sales coordination, freelance interpreting (2017–2023)",
+
+  "education": [
+    { "name": "CS50x — Computer Science", "org": "Harvard University (edX)" },
+    { "name": "Data Science Foundations", "org": "Codecademy" },
+    { "name": "Business Administration / Marketing", "org": "Agricultural University of Georgia" }
+  ],
+
+  "skills": [
+    "Databricks — PySpark, SQL, AI/BI dashboards",
+    "SQL (extraction, transformation)",
+    "Python — pandas, data cleaning, EDA",
+    "Power BI — DAX, data modelling, administration",
+    "Dremio",
+    "Agentic AI workflows & automation",
+    "Git / GitHub"
+  ],
+
+  "languages": ["English", "Georgian", "Russian"],
+
+  "work": [
+    {
+      "id": "georgian-saas",
+      "title": "Georgian SaaS",
+      "kind": "repo",
+      "category": "agentic",
+      "tag": "FULL-STACK · AGENTIC AI",
+      "year": 2026,
+      "homeRank": 1,
+      "blurb": "Multi-tenant SaaS platform — ordering, admin and tenant management — built solo end to end with Next.js, Supabase and Prisma, engineered using agentic AI workflows.",
+      "githubUrl": "https://github.com/Max-MGv/georgian-saas",
+      "liveUrl": "https://nikalasmarani.vercel.app/"
+    },
+    {
+      "id": "psp-approval",
+      "title": "PSP Approval-Ratio Tracking",
+      "kind": "dashboard",
+      "category": "dashboards",
+      "tag": "POWER BI · LIVE",
+      "year": 2024,
+      "homeRank": 2,
+      "blurb": "Monitoring payment-service-provider approval rates for a compliance operation — trends, provider comparison and drill-down.",
+      "embedUrl": "https://app.powerbi.com/view?r=eyJrIjoiNDZmMjc1Y2EtMGYzYS00MjM1LTkyZjQtMDIyZDM0NjhkODM1IiwidCI6ImZkNjhmZjYxLTI0ZTEtNGVlZC04NzllLTk2Y2ZhMjcwYjc3MyIsImMiOjEwfQ%3D%3D"
+    },
+    {
+      "id": "crypto-sales",
+      "title": "Crypto Sales Analysis",
+      "kind": "dashboard",
+      "category": "dashboards",
+      "tag": "POWER BI · LIVE",
+      "year": 2024,
+      "homeRank": 3,
+      "blurb": "Sales performance across crypto products — revenue trends, product mix and period-over-period comparison.",
+      "embedUrl": "https://app.powerbi.com/view?r=eyJrIjoiOGY5MzVmZmItNGUzOS00NTMxLWFjYjItZGQ2NDFhNWViZmMzIiwidCI6ImZkNjhmZjYxLTI0ZTEtNGVlZC04NzllLTk2Y2ZhMjcwYjc3MyIsImMiOjEwfQ%3D%3D"
+    },
+    {
+      "id": "sales-categorization",
+      "title": "Sales Categorization & Tracking",
+      "kind": "dashboard",
+      "category": "dashboards",
+      "tag": "POWER BI · LIVE",
+      "year": 2023,
+      "homeRank": null,
+      "blurb": "Categorized sales tracking with slice-and-dice filtering for operational review.",
+      "embedUrl": "https://app.powerbi.com/view?r=eyJrIjoiYWJhMzI3YjEtNjNlNS00NjdjLWJmMjEtNzQ0MDRlZTU0MThiIiwidCI6ImZkNjhmZjYxLTI0ZTEtNGVlZC04NzllLTk2Y2ZhMjcwYjc3MyIsImMiOjEwfQ%3D%3D"
+    },
+    {
+      "id": "food-delivery",
+      "title": "Food Delivery Analysis",
+      "kind": "dashboard",
+      "category": "dashboards",
+      "tag": "POWER BI · LIVE",
+      "year": 2023,
+      "homeRank": null,
+      "blurb": "Order and delivery performance analysis — volumes, timings and customer patterns.",
+      "embedUrl": "https://app.powerbi.com/view?r=eyJrIjoiNTA0NWJkYzItZGJkMS00OTk1LWJlZjAtNmExMjljOGZhN2MyIiwidCI6ImZkNjhmZjYxLTI0ZTEtNGVlZC04NzllLTk2Y2ZhMjcwYjc3MyIsImMiOjEwfQ%3D%3D"
+    },
+    {
+      "id": "telemarketing",
+      "title": "Telemarketing Campaign Analysis",
+      "kind": "dashboard",
+      "category": "dashboards",
+      "tag": "POWER BI · LIVE",
+      "year": 2023,
+      "homeRank": 4,
+      "blurb": "Campaign outcome analysis — conversion by segment, channel effectiveness and targeting insight.",
+      "embedUrl": "https://app.powerbi.com/view?r=eyJrIjoiMmM4ZTE5NTQtZDU3ZC00YjQ0LTk1MDgtMTM1ZmFmM2QxZWY2IiwidCI6ImZkNjhmZjYxLTI0ZTEtNGVlZC04NzllLTk2Y2ZhMjcwYjc3MyIsImMiOjEwfQ%3D%3D"
+    },
+    {
+      "id": "this-portfolio-site",
+      "title": "This Portfolio Site",
+      "kind": "repo",
+      "category": "agentic",
+      "tag": "WEBSITE · AGENTIC AI",
+      "year": 2026,
+      "homeRank": null,
+      "blurb": "The site you're on right now — designed and built end to end with agentic AI workflows, from layout and copy to the live Power BI embeds.",
+      "liveUrl": "index.html"
+    },
+    {
+      "id": "ab-testing",
+      "title": "A/B Testing",
+      "kind": "repo",
+      "category": "data-science",
+      "tag": "PYTHON · NOTEBOOK",
+      "year": 2023,
+      "homeRank": null,
+      "blurb": "Designing and evaluating an A/B test — hypothesis, sample sizing and significance.",
+      "githubUrl": "https://github.com/Max-MGv/A-B-Testing"
+    },
+    {
+      "id": "airlines-analysis",
+      "title": "Airline Flights Analysis",
+      "kind": "repo",
+      "category": "data-science",
+      "tag": "PYTHON · NOTEBOOK",
+      "year": 2023,
+      "homeRank": null,
+      "blurb": "Exploratory analysis of airline flight data — delays, routes and seasonal patterns.",
+      "githubUrl": "https://github.com/Max-MGv/airlines_analysis"
+    },
+    {
+      "id": "nba-trends",
+      "title": "NBA Trends",
+      "kind": "repo",
+      "category": "data-science",
+      "tag": "PYTHON · NOTEBOOK",
+      "year": 2023,
+      "homeRank": null,
+      "blurb": "Cleaning and visualizing NBA data to surface performance trends.",
+      "githubUrl": "https://github.com/Max-MGv/nba_trends"
+    }
+  ]
+}
