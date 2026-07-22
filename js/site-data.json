@@ -22,10 +22,10 @@
   },
 
   "highlights": [
-    { "value": "40+", "label": "REPORTS GOVERNED" },
-    { "value": "5", "label": "LIVE DASHBOARDS" },
-    { "value": "POWER BI → DATABRICKS", "label": "MIGRATION" },
-    { "value": "3+", "label": "YEARS IN DATA" }
+    { "value": "3+", "label": "YEARS IN DATA" },
+    { "value": "100+", "label": "REPORTS GOVERNED" },
+    { "value": "", "label": "PYTHON · PYSPARK · SQL" },
+    { "value": "", "label": "POWER BI · AGENTIC AI" }
   ],
 
   "about": {
