@@ -35,7 +35,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-.wrap { max-width: 1400px; margin: 0 auto; padding: 0 28px; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 28px; }
 
 a { color: var(--ink); }
 
