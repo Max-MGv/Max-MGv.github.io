@@ -97,13 +97,13 @@
   "work": [
     {
       "id": "georgian-saas",
-      "title": "Georgian SaaS",
+      "title": "B2B SaaS Platform",
       "kind": "repo",
       "category": "agentic",
       "tag": "FULL-STACK · AGENTIC AI",
       "year": 2026,
       "homeRank": 1,
-      "blurb": "Multi-tenant SaaS platform — ordering, admin and tenant management — built solo end to end with Next.js, Supabase and Prisma, engineered using agentic AI workflows.",
+      "blurb": "Multi-tenant SaaS platform for winemakers — wine sales, tasting bookings and guest management — built solo end to end with Next.js, Supabase and Prisma, engineered using agentic AI workflows.",
       "githubUrl": "https://github.com/Max-MGv/georgian-saas",
       "liveUrl": "https://nikalasmarani.vercel.app/"
     },
