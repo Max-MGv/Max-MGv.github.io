@@ -27,5 +27,30 @@ window.RenderUtils = (function () {
     code: '<svg class="ico" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4 1.5 8 5 12M11 4 14.5 8 11 12"/></svg>',
   };
 
+  /* mailto: links don't do anything visible if the browser has no default
+     mail client configured. Copy the address to the clipboard as a fallback
+     so the user still gets something useful out of the click. */
+  function initMailtoFallback() {
+    document.querySelectorAll('a[href^="mailto:"]').forEach((link) => {
+      link.addEventListener("click", () => {
+        if (!navigator.clipboard) return;
+        const email = link.href.replace(/^mailto:/, "").split("?")[0];
+        navigator.clipboard.writeText(email).then(() => {
+          const tip = document.createElement("span");
+          tip.className = "copied-tip";
+          tip.textContent = "Copied!";
+          link.appendChild(tip);
+          setTimeout(() => tip.remove(), 1400);
+        }).catch(() => {});
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMailtoFallback);
+  } else {
+    initMailtoFallback();
+  }
+
   return { esc, loadSiteData, showLoadError, ICONS };
 })();
