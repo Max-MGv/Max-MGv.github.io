@@ -197,7 +197,7 @@
       "year": 2026,
       "homeRank": null,
       "blurb": "The site you're on right now — designed and built end to end with agentic AI workflows, from layout and copy to the live Power BI embeds.",
-      "liveUrl": "index.html"
+      "liveUrl": "/"
     },
     {
       "id": "ab-testing",
