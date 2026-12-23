@@ -56,7 +56,8 @@
 
   function repoCardHtml(w) {
     const links = [];
-    if (w.liveUrl) links.push(`<a href="${esc(w.liveUrl)}" target="_blank" rel="noopener">Live site ↗</a>`);
+    if (w.caseUrl) links.push(`<a href="${esc(w.caseUrl)}">Case study →</a>`);
+    if (w.liveUrl) links.push(`<a href="${esc(w.liveUrl)}" target="_blank" rel="noopener">${w.caseUrl ? "Live demo" : "Live site"} ↗</a>`);
     if (w.githubUrl) links.push(`<a href="${esc(w.githubUrl)}" target="_blank" rel="noopener">GitHub ↗</a>`);
 
     // Single link (no GitHub/live split) renders as one clickable card,

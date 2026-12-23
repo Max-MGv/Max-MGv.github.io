@@ -9,6 +9,7 @@ Minimal static site: no build step, no dependencies. Edit a file, refresh the br
 | `index.html` | Home — intro, featured work, about |
 | `projects.html` | Power BI dashboards (live embeds) + GitHub projects |
 | `cv.html` | CV page |
+| `vineworks.html` | Vineworks case study (text lives in this file, not in `site-data.json`) |
 | `js/site-data.json` | **All site content lives here.** One file drives every page — edit this, or use `/MaxAdmin`. |
 | `js/render-utils.js` | Shared fetch + HTML-escaping helpers used by every render script |
 | `js/home-render.js` | Renders `site-data.json` into `index.html` |

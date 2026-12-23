@@ -6,34 +6,52 @@
     "phone": "+995 593 11 48 49",
     "email": "max.mghvdliashvili@gmail.com"
   },
-
   "links": [
-    { "label": "max-mgv.vercel.app", "url": "https://max-mgv.vercel.app" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/max-mg-a7365428b/" },
-    { "label": "GitHub", "url": "https://github.com/Max-MGv" }
+    {
+      "label": "max-mgv.vercel.app",
+      "url": "https://max-mgv.vercel.app"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/max-mg-a7365428b/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Max-MGv"
+    }
   ],
-
   "hero": {
     "kicker": "DATA ANALYST",
     "kickerSub": "TBC BANK — TBILISI",
-    "headline": ["Raw, messy data in.", "Decisions out."],
+    "headline": [
+      "Raw, messy data in.",
+      "Decisions out."
+    ],
     "lede": "Databricks, PySpark & SQL by day — dashboards, pipelines and agentic AI tools for the payments domain at Georgia's largest bank. Live Power BI work below, explorable in your browser.",
     "photoCaption": "MAX — TBILISI ☺"
   },
-
   "highlights": [
-    { "value": "3+", "label": "YEARS IN DATA" },
-    { "value": "100+", "label": "REPORTS GOVERNED" },
-    { "value": "", "label": "PYTHON · PYSPARK · SQL" },
-    { "value": "", "label": "POWER BI · AGENTIC AI" }
+    {
+      "value": "3+",
+      "label": "YEARS IN DATA"
+    },
+    {
+      "value": "100+",
+      "label": "REPORTS GOVERNED"
+    },
+    {
+      "value": "",
+      "label": "PYTHON · PYSPARK · SQL"
+    },
+    {
+      "value": "",
+      "label": "POWER BI · AGENTIC AI"
+    }
   ],
-
   "about": {
     "text": "Before data I was a sous-chef, a marketer at Philip Morris, and a military interpreter — an unusual path that taught me to communicate clearly and stay calm when things are on fire. Since 2023 I've worked in analytics across compliance, FMCG and banking. CS50x graduate, currently deep in Databricks and building things with agentic AI."
   },
-
   "profile": "Data analyst moving into data engineering. At TBC Bank — the largest bank in Georgia — I work in Databricks (PySpark, SQL, AI/BI dashboards) and build internal tools with agentic AI workflows, after several years of building and administering Power BI reporting. I turn raw, messy data into reporting that people actually use.",
-
   "experience": [
     {
       "role": "Data Analyst",
@@ -73,15 +91,21 @@
       "bullets": []
     }
   ],
-
   "earlierCareer": "Sous-chef (Adjara Group) · Digital marketing execution (Philip Morris International) · Military interpreter (KVG, Hohenfels) · Event & sales coordination, freelance interpreting (2017–2023)",
-
   "education": [
-    { "name": "CS50x — Computer Science", "org": "Harvard University (edX)" },
-    { "name": "Data Science Foundations", "org": "Codecademy" },
-    { "name": "Business Administration / Marketing", "org": "Agricultural University of Georgia" }
+    {
+      "name": "CS50x — Computer Science",
+      "org": "Harvard University (edX)"
+    },
+    {
+      "name": "Data Science Foundations",
+      "org": "Codecademy"
+    },
+    {
+      "name": "Business Administration / Marketing",
+      "org": "Agricultural University of Georgia"
+    }
   ],
-
   "skills": [
     "Databricks — PySpark, SQL, AI/BI dashboards",
     "SQL (extraction, transformation)",
@@ -91,21 +115,23 @@
     "Agentic AI workflows & automation",
     "Git / GitHub"
   ],
-
-  "languages": ["English", "Georgian", "Russian"],
-
+  "languages": [
+    "English",
+    "Georgian",
+    "Russian"
+  ],
   "work": [
     {
-      "id": "georgian-saas",
-      "title": "B2B SaaS Platform",
+      "id": "vineworks",
+      "title": "Vineworks",
       "kind": "repo",
       "category": "agentic",
-      "tag": "FULL-STACK · AGENTIC AI",
+      "tag": "FULL-STACK · AGENTIC ENGINEERING",
       "year": 2026,
       "homeRank": 1,
-      "blurb": "Multi-tenant SaaS platform for winemakers — wine sales, tasting bookings and guest management — built solo end to end with Next.js, Supabase and Prisma, engineered using agentic AI workflows.",
-      "githubUrl": "https://github.com/Max-MGv/georgian-saas",
-      "liveUrl": "https://nikalasmarani.vercel.app/"
+      "blurb": "The booking and sales platform a Georgian winery runs on. I own it end to end: architecture, data model, front end, back end, payments and releases.",
+      "liveUrl": "https://demo.vineworks.ge",
+      "caseUrl": "vineworks.html"
     },
     {
       "id": "psp-approval",

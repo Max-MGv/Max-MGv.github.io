@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vineworks — Max Mghvdliashvili</title>
+  <meta name="description" content="Vineworks: a multi-tenant booking and sales platform for Georgian wineries. Architecture, decisions and how it is engineered." />
+  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="stylesheet" href="css/vineworks.css?v=1" />
+</head>
+<body>
+  <div class="wide">
+    <nav>
+      <span class="nav-left">
+        <a class="brand" href="index.html">MAX MGHVDLIASHVILI</a>
+        <span class="nav-icons">
+          <a class="icon-pill" href="mailto:max.mghvdliashvili@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="16" height="12" rx="1.5"/><path d="M3 5.5 10 11 17 5.5"/></svg>
+          </a>
+          <a class="icon-pill" href="tel:+995593114849" aria-label="Call" title="Call">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h2.8l1.2 3.4L6.8 8.1a10.5 10.5 0 0 0 5.1 5.1l1.7-1.7 3.4 1.2v2.8c0 .9-.8 1.6-1.7 1.5C8.8 16.3 3.7 11.2 3 4.7 2.9 3.8 3.6 3 4.5 3z"/></svg>
+          </a>
+          <a class="icon-pill" href="https://www.linkedin.com/in/max-mg-a7365428b/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6.7 8.3v6M6.7 6v.01M9.7 14.3V8.3M9.7 10.8c0-1.4 1-2.5 2.3-2.5s2.3 1.1 2.3 2.5v3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </span>
+      </span>
+      <span class="links">
+        <a href="projects.html">WORK ←</a>
+        <a href="https://github.com/Max-MGv">GITHUB ↗</a>
+        <a class="primary" href="cv.html">CV + PDF →</a>
+      </span>
+    </nav>
+  </div>
+<main class="case">
+  <div class="wide">
+    <header class="case-hero">
+      <div class="kicker"><b>FULL-STACK</b>&nbsp;&nbsp;AGENTIC ENGINEERING</div>
+      <h1>Vineworks<br /><em>runs a winery’s bookings and sales.</em></h1>
+      <p class="lede">A multi-tenant platform for Georgian wineries, in production since 2026. I own it end to end: architecture, data model, front end, back end, payments, infrastructure and every release.</p>
+      <div class="cta-row">
+        <a class="btn accent" href="https://demo.vineworks.ge" target="_blank" rel="noopener">Try the live demo ↗</a>
+        <a class="btn" href="https://demo.vineworks.ge/live" target="_blank" rel="noopener">See guest and winery side by side ↗</a>
+      </div>
+      <div class="case-pic">
+        <img class="shot desk" src="img/vineworks/admin.webp" width="1800" height="1125" alt="The winery's back office: a table of upcoming bookings with totals and statuses" />
+        <img class="ph" src="img/vineworks/home-en.webp" width="640" height="1385" alt="The winery's public site on a phone" />
+      </div>
+    </header>
+  </div>
+
+  <div class="bleed">
+    <div class="wide">
+      <section style="padding-top:56px">
+        <div class="journey-head">
+          <div>
+            <h2>One booking, end to end</h2>
+            <p class="intro">Chiara wants to bring four friends for a tasting. This is her booking on every screen it touches. The switch shows what a Georgian-speaking guest gets.</p>
+          </div>
+          <div class="lang" role="group" aria-label="Language of the guest screens">
+            <button type="button" data-lang="en" aria-pressed="true">English</button>
+            <button type="button" data-lang="ka" aria-pressed="false" lang="ka">ქართული</button>
+          </div>
+        </div>
+
+        <article class="stop">
+          <div>
+            <p class="who">GUEST, ON A PHONE</p>
+            <h3>She books</h3>
+            <p>Real opening hours, group minimums and live prices. The form prices the visit as she fills it in: 5 guests, 350₾.</p>
+          </div>
+          <div class="pair">
+            <button class="zoom" type="button"><img class="shot phone" src="img/vineworks/home-en.webp" data-en="img/vineworks/home-en.webp" data-ka="img/vineworks/home-ka.webp" width="640" height="1385" loading="lazy" alt="The winery's home page on a phone" /></button>
+            <button class="zoom" type="button"><img class="shot phone" src="img/vineworks/book-en.webp" data-en="img/vineworks/book-en.webp" data-ka="img/vineworks/book-ka.webp" width="640" height="1385" loading="lazy" alt="The booking form filled in for Chiara Moretti, 5 guests, total 350 lari" /></button>
+          </div>
+        </article>
+
+        <article class="stop">
+          <div>
+            <p class="who">WINERY</p>
+            <h3>It lands in the back office</h3>
+            <p>Private guests and tour companies in one list, each with its own prices and contacts. Also as a calendar, a board, a CSV or a printed day sheet.</p>
+          </div>
+          <button class="zoom" type="button"><span class="ring"><img class="shot" src="img/vineworks/arrives.webp" width="1800" height="690" loading="lazy" alt="Bookings table with Chiara Moretti's booking outlined" /></span></button>
+        </article>
+
+        <article class="stop">
+          <div>
+            <p class="who">WINERY</p>
+            <h3>The team works from one record</h3>
+            <p>Guests, dishes, add-ons, wine for the table, extra charges and payment. Every status change and edit goes on the booking’s own timeline.</p>
+          </div>
+          <button class="zoom" type="button"><img class="shot" src="img/vineworks/record.webp" width="1386" height="954" loading="lazy" alt="Chiara Moretti's booking page with its status steps and details" /></button>
+        </article>
+
+        <article class="stop">
+          <div>
+            <p class="who">GUEST</p>
+            <h3>She gets an invoice</h3>
+            <p>A PDF generated on the server in either language, from the same pricing code as the form, the booking page and the reports.</p>
+          </div>
+          <button class="zoom" type="button"><img class="shot" src="img/vineworks/invoice-en.webp" data-en="img/vineworks/invoice-en.webp" data-ka="img/vineworks/invoice-ka.webp" width="1241" height="1029" loading="lazy" alt="PDF invoice for Chiara Moretti, 350 lari" /></button>
+        </article>
+
+        <article class="stop">
+          <div>
+            <p class="who">OWNER</p>
+            <h3>It counts in the numbers</h3>
+            <p>Revenue by month and by company, bookings and wine sales. I build reports for a living, so this part had to answer the questions an owner really asks.</p>
+          </div>
+          <button class="zoom" type="button"><img class="shot" src="img/vineworks/reports.webp" width="1800" height="1352" loading="lazy" alt="Statistics page with revenue by month and by company" /></button>
+        </article>
+        <p class="note">Real screens from the public demo. The winery, guests and figures in it are made up.</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="wide">
+    <section>
+      <h2>One codebase, any winery</h2>
+      <p class="intro">Each winery gets its own domain, brand, languages, prices and set of modules. The product is the same deployment: this is one page in four of its 16 themes.</p>
+      <div class="brands">
+        <figure><img class="shot phone" src="img/vineworks/theme-clay.webp" width="560" height="915" loading="lazy" alt="Home page in the terracotta theme" /><figcaption>Terracotta &amp; clay</figcaption></figure>
+        <figure><img class="shot phone" src="img/vineworks/theme-midnight.webp" width="560" height="915" loading="lazy" alt="Home page in the dark theme" /><figcaption>Midnight cellar</figcaption></figure>
+        <figure><img class="shot phone" src="img/vineworks/theme-olive.webp" width="560" height="915" loading="lazy" alt="Home page in the olive theme" /><figcaption>Olive grove</figcaption></figure>
+        <figure><img class="shot phone" src="img/vineworks/theme-harbor.webp" width="560" height="915" loading="lazy" alt="Home page in the blue theme" /><figcaption>Harbor blue</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>How the system fits together</h2>
+      <p class="intro">What happens when someone opens a winery’s site.</p>
+      <ol class="path">
+        <li><b>Domain</b>The guest opens the winery’s own address.</li>
+        <li><b>Proxy</b>Turns the address into a tenant, its theme and its modules.</li>
+        <li><b>Next.js</b>Server components render the page. Server actions handle the writes.</li>
+        <li><b>Tenant transaction</b>Sets the tenant and drops to a restricted database role.</li>
+        <li class="core"><b>Postgres</b>Row-level security returns that winery’s rows and no one else’s.</li>
+      </ol>
+      <dl class="layers">
+        <div><dt>Front end</dt><dd>Public site, wine shop, winery admin and platform admin in React and TypeScript. Phone and desktop, English and Georgian.</dd></div>
+        <div><dt>Back end</dt><dd>Next.js server actions and API routes: pricing, bookings, wine orders, invoices, email and access control.</dd></div>
+        <div><dt>Data</dt><dd>Postgres on Supabase through Prisma. 36 models, versioned migrations, row-level security.</dd></div>
+        <div><dt>Payments</dt><dd>Hosted card checkout with signed callbacks, payment links and QR codes, and a nightly reconciliation job.</dd></div>
+        <div><dt>Operations</dt><dd>Separate staging and production with their own databases, backups before every database change, release notes and a support board for clients.</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Four decisions that shaped it</h2>
+
+      <article class="decision">
+        <h3>Let the database keep wineries apart</h3>
+        <div>
+          <p>Filtering by winery in application code works until one query forgets. Postgres can enforce it, but the default connection role <b>skips those rules silently</b>.</p>
+          <p>So tenant queries run in a transaction that names the winery and gives up its privileges first. If the winery is missing, the answer is no rows.</p>
+          <pre>SELECT set_config('app.tenant_id', $1, true);
+SET LOCAL ROLE app_user;</pre>
+        </div>
+      </article>
+
+      <article class="decision">
+        <h3>A payment can settle only once</h3>
+        <div>
+          <p>The payment provider can report the same payment twice within milliseconds. Checking “is it paid yet?” first lets both calls through.</p>
+          <p>The check and the write are <b>one atomic update</b>, so exactly one call wins. Amounts are compared as whole tetri, never as decimals, and a mismatch is refused.</p>
+        </div>
+      </article>
+
+      <article class="decision">
+        <h3>Measure before building the fix</h3>
+        <div>
+          <p>The home page took about 3 seconds to start loading. I had a caching layer planned. Cutting the queries to a third changed nothing, which meant the diagnosis was wrong.</p>
+          <p>The server was in Washington and the database in Frankfurt. <b>Four lines of config</b> moved them together, and the caching layer was never built.</p>
+          <div class="bars" role="img" aria-label="Time to first byte: 2.93 seconds before, 0.40 seconds after">
+            <div>Before<i style="--v:1"><span>2.93 s</span></i></div>
+            <div>After<i style="--v:.137"><span>0.40 s</span></i></div>
+          </div>
+          <p class="note">Time to first byte, home page.</p>
+        </div>
+      </article>
+
+      <article class="decision">
+        <h3>Reverse the first architecture early</h3>
+        <div>
+          <p>I started with a separate deployment for each winery: simple, and safe for a first client. It also means every fix ships once per client, and some get forgotten.</p>
+          <p>Five weeks in, I moved everything to <b>one shared, multi-tenant system</b>, while there was still only one winery’s data to migrate.</p>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <div class="bleed">
+    <div class="wide">
+      <section style="padding-top:56px">
+        <h2>Agentic engineering, with a real harness</h2>
+        <p class="intro">I set the architecture, write the specs and decide what ships. Coding agents implement inside an environment I built for them, and nothing they produce reaches a winery without passing it.</p>
+        <ol class="flow">
+          <li class="me"><b>Spec</b>Scope, data model and trade-offs. Mine.</li>
+          <li><b>Build</b>Agents implement in reviewable pieces.</li>
+          <li><b>Verify</b>107 automated tests in five tiers, plus independent agent reviews.</li>
+          <li><b>Staging</b>The real thing, on its own database.</li>
+          <li class="me"><b>Release</b>Nothing goes live without my explicit approval.</li>
+        </ol>
+        <div class="harness">
+          <div><h3>Context</h3><p>A versioned knowledge base of plans, decisions, architecture and past mistakes. Every agent session starts from it.</p></div>
+          <div><h3>Guardrails</h3><p>Hooks that inspect commands before they run, block the destructive ones and back up the database before the rest.</p></div>
+          <div><h3>Feedback</h3><p>Browser tests across booking, admin, both languages and card payments, up to a real checkout on the provider’s test account.</p></div>
+        </div>
+        <article class="incident">
+          <h3>The day an agent wiped a database</h3>
+          <div>
+            <p>In October an agent checked a migration with a command that treats its target as disposable. The target was the development database. Production was separate and untouched; the rest was rebuilt by the next day.</p>
+            <p>A written rule would not have been enough, so I moved it into the harness: that class of command is now blocked before it runs, and any database change needs a fresh backup. <b>If the backup fails, so does the command.</b></p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </div>
+
+  <div class="wide">
+    <section>
+      <div class="case-end">
+        <div>
+          <h2>See it running</h2>
+          <p class="intro">The demo is a full winery you can click through and change. It resets every night. The code is private; I’m happy to walk you through it.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn accent" href="https://demo.vineworks.ge" target="_blank" rel="noopener">Try the live demo ↗</a>
+          <a class="btn" href="mailto:max.mghvdliashvili@gmail.com">Ask for a walkthrough</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+  <div class="wide">
+    <footer>
+      <div class="foot">
+        <div class="big">Say <a href="mailto:max.mghvdliashvili@gmail.com">hello.</a></div>
+        <div class="small">
+          <a href="https://github.com/Max-MGv">GITHUB ↗</a> / <a href="https://www.linkedin.com/in/max-mg-a7365428b/">LINKEDIN ↗</a> / <a href="cv.html">CV →</a><br />
+          TBILISI, 44.79°E
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/render-utils.js?v=2"></script>
+  <script src="js/vineworks.js?v=1"></script>
+</body>
+</html>

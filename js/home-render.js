@@ -13,6 +13,8 @@
     .then((d) => render(d))
     .catch((err) => showLoadError(document.getElementById("hero-kicker"), err));
 
+  function w_case(w) { return w.caseUrl; }
+
   function render(d) {
     const h = d.hero;
 
@@ -40,8 +42,26 @@
     const workList = document.getElementById("selected-work");
     if (workList) {
       const rows = d.work
-        .filter((w) => w.homeRank != null)
+        .filter((w) => w.homeRank != null && !w.caseUrl)
         .sort((a, b) => a.homeRank - b.homeRank);
+
+      const f = d.work.find((w) => w.caseUrl && w.homeRank != null);
+      const featureHtml = !f ? "" : `
+        <article class="feature">
+          <div class="feature-text">
+            <div class="meta">${esc(f.tag)}</div>
+            <h3><a href="${esc(w_case(f))}">${esc(f.title)}</a></h3>
+            <p>${esc(f.blurb)}</p>
+            <div class="cta-row">
+              <a class="btn accent" href="${esc(w_case(f))}">Read the case study →</a>
+              <a class="btn" href="${esc(f.liveUrl)}" target="_blank" rel="noopener">Live demo ↗</a>
+            </div>
+          </div>
+          <a class="feature-pic" href="${esc(w_case(f))}" tabindex="-1" aria-hidden="true">
+            <img class="desk" src="img/vineworks/admin.webp" alt="" />
+            <img class="ph" src="img/vineworks/book-en.webp" alt="" />
+          </a>
+        </article>`;
 
       const rowsHtml = rows
         .map((w, i) => {
@@ -59,7 +79,7 @@
 
       const nextNo = String(rows.length + 1).padStart(2, "0");
       workList.innerHTML = `
-        ${rowsHtml}
+        ${featureHtml}${rowsHtml}
         <a class="row" href="projects.html">
           <span class="no">${nextNo}</span><span class="name">All work — dashboards + code</span>
           <span class="tag">EVERYTHING</span><span class="yr"></span><span class="go">→</span>
