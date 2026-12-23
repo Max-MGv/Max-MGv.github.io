@@ -330,7 +330,7 @@
         { key: "embedUrl", label: "Power BI embed URL (dashboards only)", type: "url", check: "powerbi" },
         { key: "liveUrl", label: "Live site URL", type: "url" },
         { key: "githubUrl", label: "GitHub URL", type: "url" },
-        { key: "caseUrl", label: "Case study page (e.g. vineworks.html) - with a home rank, shows as the big card on Home" },
+        { key: "caseUrl", label: "Case study page (e.g. /vineworks) - with a home rank, shows as the big card on Home" },
       ],
       { id: "", title: "", kind: "repo", category: "agentic", tag: "", year: new Date().getFullYear(), homeRank: null, blurb: "", embedUrl: "", liveUrl: "", githubUrl: "", caseUrl: "" },
       (item) => item.title || "(untitled)"

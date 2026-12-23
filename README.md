@@ -16,6 +16,7 @@ Minimal static site: no build step, no dependencies. Edit a file, refresh the br
 | `js/work-render.js` | Renders `site-data.json` into `projects.html` |
 | `js/cv-render.js` | Renders `site-data.json` into `cv.html` |
 | `MaxAdmin/` | Local-draft content editor UI (unlisted — see below) |
+| `vercel.json` | Makes Vercel serve pages without `.html` in the address |
 | `css/style.css` | All styling, light + dark mode. Colors are at the top. |
 | `Max_Mg_CV.pdf` / `Max_Mg_CV_Compact.pdf` | Downloadable CV PDFs |
 
@@ -49,6 +50,9 @@ with `"kind": "dashboard"`, `"category": "dashboards"`, and that URL as
 
 Any static server works, e.g.: `python -m http.server 8741 --directory site`
 then open http://localhost:8741
+
+Menu links have no `.html` (both hosts add it), so a plain local server cannot
+follow them. Locally, open `/projects.html`, `/cv.html` or `/vineworks.html` directly.
 
 ## Deploying
 

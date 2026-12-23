@@ -66,7 +66,7 @@
       const rowsHtml = rows
         .map((w, i) => {
           const no = String(i + 1).padStart(2, "0");
-          const href = w.kind === "dashboard" ? `projects.html#${w.id}` : w.githubUrl || w.liveUrl;
+          const href = w.kind === "dashboard" ? `/projects#${w.id}` : w.githubUrl || w.liveUrl;
           const goIcon = w.kind === "dashboard" ? "→" : "↗";
           const icon = w.kind === "dashboard" ? ICONS.bar : ICONS.code;
           return `
@@ -80,7 +80,7 @@
       const nextNo = String(rows.length + 1).padStart(2, "0");
       workList.innerHTML = `
         ${featureHtml}${rowsHtml}
-        <a class="row" href="projects.html">
+        <a class="row" href="/projects">
           <span class="no">${nextNo}</span><span class="name">All work — dashboards + code</span>
           <span class="tag">EVERYTHING</span><span class="yr"></span><span class="go">→</span>
         </a>`;

@@ -131,7 +131,7 @@
       "homeRank": 1,
       "blurb": "The booking and sales platform a Georgian winery runs on. I own it end to end: architecture, data model, front end, back end, payments and releases.",
       "liveUrl": "https://demo.vineworks.ge",
-      "caseUrl": "vineworks.html"
+      "caseUrl": "/vineworks"
     },
     {
       "id": "psp-approval",
