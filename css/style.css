@@ -488,6 +488,7 @@ footer .small a:hover { color: var(--ink); text-decoration: underline; text-unde
 
 /* ---- Print: the CV page prints as a clean A4 resume ---- */
 @media print {
+  .cv-toggle { display: none; }
   @page { margin: 11mm 13mm; }
   body { background: #fff; color: #111; font-size: 12px; line-height: 1.45; }
   nav, footer, .cv-actions, .page-intro { display: none !important; }

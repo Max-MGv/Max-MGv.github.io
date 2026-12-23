@@ -8,7 +8,7 @@
   },
 
   "links": [
-    { "label": "max-mgv.github.io", "url": "https://max-mgv.github.io" },
+    { "label": "max-mgv.vercel.app", "url": "https://max-mgv.vercel.app" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/max-mg-a7365428b/" },
     { "label": "GitHub", "url": "https://github.com/Max-MGv" }
   ],

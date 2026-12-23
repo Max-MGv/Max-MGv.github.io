@@ -1,4 +1,4 @@
-# max-mgv.github.io — personal site
+# max-mgv.vercel.app — personal site
 
 Minimal static site: no build step, no dependencies. Edit a file, refresh the browser.
 
@@ -20,7 +20,7 @@ Minimal static site: no build step, no dependencies. Edit a file, refresh the br
 
 ## Updating content
 
-**Option A — `/MaxAdmin`:** open `https://max-mgv.github.io/MaxAdmin/` (not linked
+**Option A — `/MaxAdmin`:** open `https://max-mgv.vercel.app/MaxAdmin/` (not linked
 in nav — bookmark it). Edit any field; the preview pane on the right shows the
 real page updating live. Nothing publishes automatically — click
 **Export site-data.json**, replace `site/js/site-data.json` with the downloaded
@@ -51,5 +51,7 @@ then open http://localhost:8741
 
 ## Deploying
 
-This folder's contents go in the `Max-MGv.github.io` repo (root). Push to
-`main` and GitHub Pages serves it at https://max-mgv.github.io within a minute.
+This folder's contents go in the `Max-MGv.github.io` repo (root). A push to
+`main` updates the old address, https://max-mgv.github.io (GitHub Pages).
+The main address, https://max-mgv.vercel.app, is published separately from a
+clean checkout with `vercel deploy --prod`.
